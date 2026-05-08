@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Primera Página</title>
+
+<style>
+    body{
+        margin:0;
+        font-family:Arial, sans-serif;
+        background:linear-gradient(135deg,#111,#222,#444);
+        color:white;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    .contenedor{
+        text-align:center;
+        background:rgba(255,255,255,0.1);
+        padding:40px;
+        border-radius:20px;
+        box-shadow:0 0 20px rgba(0,0,0,0.5);
+        width:300px;
+    }
+
+    h1{
+        font-size:35px;
+        margin-bottom:10px;
+    }
+
+    p{
+        font-size:18px;
+    }
+
+    button{
+        margin-top:20px;
+        padding:12px 20px;
+        border:none;
+        border-radius:10px;
+        background:#00bfff;
+        color:white;
+        font-size:16px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    button:hover{
+        background:#0099cc;
+        transform:scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Hola 😼</h1>
+    <p>Mi página web ya está funcionando.</p>
+
+    <button onclick="saludo()">
+        Pícale aquí
+    </button>
+</div>
+
+<script>
+function saludo(){
+    alert("Yastaz 😎 Tu página funciona chido");
+}
+</script>
+
+</body>
+</html>
